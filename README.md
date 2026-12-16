@@ -13,6 +13,7 @@
 - Microsoft Cats vs Dogs Dataset
 - Classes: Cat, Dog
 - Approximately 23,000 images
+- for download dataset [Click here to download the dataset](https://mega.nz/file/xngz3TaR#cy8wBgQOadd2UgwGU4lGEJNYVvzOQAFuN-DjHqjL5Oo)
 
 ## Model Architecture
 | Layer | Configuration | Activation / Function |
@@ -42,3 +43,5 @@ pip install tensorflow numpy matplotlib jupyter
 ```bash
 jupyter notebook
 ```
+
+**Note:** The dataset is provided as a ZIP file. Extract it before running the project.
