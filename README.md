@@ -1,18 +1,18 @@
-# cat and dog classifire
--  model that classifies images of dogs and cats.
+# cat and dog classifier
+-  deep learning model that classifies images of dogs and cats.
 
 ## Features
-- Deep Learing
+- Deep Learning
 - TensorFlow / Keras
 - image_dataset_from_directory()
-- Numpy
+- NumPy
 - Matplotlib
 - Jupyter Notebook
   
 ## Dataset
 - Microsoft Cats vs Dogs Dataset
 - Classes: Cat, Dog
-- Approx. 23,000 Images
+- Approximately 23,000 images
 
 ## Model Architecture
 | Layer | Configuration | Activation / Function |
